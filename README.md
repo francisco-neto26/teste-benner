@@ -1,26 +1,37 @@
-# Project Empty Template
+# Network Challenge
 
-Este é um repositório de exemplo para você começar a desenvolver a questão, leia com atenção os requisitos do enunciado da questão na plataforma e seguia as boas práticas sobre como utilizar este repositório.
+Implementação em C# da classe `Network` para gerenciar conexões diretas e indiretas entre elementos e consultar o menor nível de conexão entre eles.
 
+## Tecnologias utilizadas
 
-## Readme do Repositório
+- C#
+- .NET 10
+- xUnit
 
-- Deve conter o título do projeto
-- Uma descrição sobre o projeto em frase
-- Deve conter uma lista com linguagem, framework e/ou tecnologias usadas
-- Como instalar e usar o projeto (instruções)
-- Não esqueça o [.gitignore](https://www.toptal.com/developers/gitignore)
-- Se está usando github pessoal, referencie que é um challenge by coodesh:  
+## Como instalar e executar
 
->  This is a challenge by [Coodesh](https://coodesh.com/)
+1. Clone o repositório:
 
-## Finalização e Instruções para a Apresentação
+```bash
+git clone <url-do-repositorio>
+cd teste-benner
+```
 
-1. Adicione o link do repositório com a sua solução na questão na plataforma
-2. Verifique se o Readme está bom e faça o commit final em seu repositório;
-3. Envie e aguarde as instruções para seguir. Caso o teste tenha apresentação de vídeo, dentro da tela de entrega será possível gravar após adicionar o link do repositório. Sucesso e boa sorte. =)
+2. Restaure as dependências e compile o projeto:
 
+```bash
+dotnet build
+```
 
-## Suporte
+3. Execute os testes unitários:
 
-Para tirar dúvidas sobre o processo envie uma mensagem diretamente a um especialista no chat da plataforma. 
+```bash
+dotnet test
+```
+
+## Estrutura
+
+- `src/NetworkChallenge/Network.cs`: implementação da classe `Network` (`connect`, `disconnect`, `query` e `levelConnection`).
+- `tests/NetworkChallenge.Tests/NetworkTests.cs`: testes unitários cobrindo conexões diretas, indiretas, desconexões e validações de erro.
+
+> This is a challenge by [Coodesh](https://coodesh.com/)
